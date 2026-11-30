@@ -1,0 +1,42 @@
+{
+  "issuer": "https://cameronjhunter.github.io",
+  "authorization_endpoint": "https://sg-productcatalogue.demo.sugarcrm.com/rest/v11_27/claude/oauth/authorize",
+  "token_endpoint": "https://sg-productcatalogue.demo.sugarcrm.com/rest/v11_27/claude/oauth/token",
+  "registration_endpoint": "https://sg-productcatalogue.demo.sugarcrm.com/rest/v11_27/claude/oauth/register",
+  "revocation_endpoint": "https://sg-productcatalogue.demo.sugarcrm.com/rest/v11_27/claude/oauth/revoke",
+  "response_types_supported": [
+    "code"
+  ],
+  "response_modes_supported": [
+    "query"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "token_endpoint_auth_methods_supported": [
+    "none",
+    "client_secret_post",
+    "client_secret_basic"
+  ],
+  "revocation_endpoint_auth_methods_supported": [
+    "none",
+    "client_secret_post",
+    "client_secret_basic"
+  ],
+  "scopes_supported": [
+    "sugar"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "jwks_uri": "https://sg-productcatalogue.demo.sugarcrm.com/rest/v11_27/claude/oauth/jwks",
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "authorization_response_iss_parameter_supported": false,
+  "service_documentation": "https://sg-productcatalogue.demo.sugarcrm.com/index.php#Home/layout/claude-admin"
+}
